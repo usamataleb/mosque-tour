@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fbf7ee;
+  --foreground: #16211f;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-cormorant);
+
+  /* Lagoon: Zanzibar's ocean palette */
+  --color-lagoon-50: #eefaf7;
+  --color-lagoon-100: #d2f0e9;
+  --color-lagoon-200: #a3e0d3;
+  --color-lagoon-300: #6cc9b8;
+  --color-lagoon-400: #3ead9c;
+  --color-lagoon-500: #228b7d;
+  --color-lagoon-600: #187167;
+  --color-lagoon-700: #145c54;
+  --color-lagoon-800: #124a44;
+  --color-lagoon-900: #0e3733;
+  --color-lagoon-950: #082220;
+
+  /* Sand & clove: Stone Town coral stone and spice-island earth */
+  --color-sand-50: #fdfaf3;
+  --color-sand-100: #fbf7ee;
+  --color-sand-200: #f4ead2;
+  --color-sand-300: #e9d6ad;
+  --color-sand-400: #d9bb7c;
+  --color-clove-500: #b5652f;
+  --color-clove-600: #954f24;
+  --color-clove-700: #7a401f;
+
+  /* Gold accent */
+  --color-gold-300: #e8cd80;
+  --color-gold-400: #d9b34a;
+  --color-gold-500: #c79a2e;
+  --color-gold-600: #a67c22;
+
+  /* Ink */
+  --color-ink-900: #16211f;
+  --color-ink-700: #34423f;
+  --color-ink-500: #5b6b67;
+
+  --shadow-soft: 0 20px 50px -20px rgba(8, 34, 32, 0.35);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::selection {
+  background: var(--color-gold-400);
+  color: var(--color-lagoon-950);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Repeating 8-point star motif used as a thin decorative divider */
+.pattern-divider {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg fill='none' stroke='%23c79a2e' stroke-width='1' stroke-opacity='0.5'%3E%3Cpath d='M16 2 L20 12 L30 16 L20 20 L16 30 L12 20 L2 16 L12 12 Z'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center;
+  background-size: 32px 32px;
+}
+
+.pattern-bg {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1' stroke-opacity='0.08'%3E%3Cpath d='M32 4 L38 26 L60 32 L38 38 L32 60 L26 38 L4 32 L26 26 Z'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 64px 64px;
+}
